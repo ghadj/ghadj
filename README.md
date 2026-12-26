@@ -23,10 +23,6 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 - **[Rosbag Extract Audio Video](https://github.com/ghadj/rosbag-extract-audio-video)**: Extracts audio and video from ROS bag files, including recordings where the camera images and the audio are stored in separate bags. Based on jsk_rosbag_tools.
 - **[Dotfiles](https://github.com/ghadj/dotfiles)**: Personal configuration files for macOS development with Zsh, tmux and Vim/Neovim.
 
-## Course projects
-
-- **[Photon Mapping](https://github.com/ghadj/Photon-Mapping)**: A CPU implementation of the photon-mapping global illumination algorithm in C++, tested on a variation of the Cornell box.
-
 ## Practice
 
 - **[LeetCode Archive](https://github.com/ghadj/leet-code-archive)**: Java solutions to 42 LeetCode problems, organised by topic, with alternative approaches for some.
@@ -34,4 +30,4 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 
 ## Archived
 
-[Just a LIF](https://github.com/ghadj/Just-A-LIF) · [Kohonen Neural Network](https://github.com/ghadj/Kohonen-Neural-Network) · [RBF Neural Network](https://github.com/ghadj/RBF-Neural-Network) · [Simple Neural Network](https://github.com/ghadj/Simple-Neural-Network) · [Graph Split SAT Solver](https://github.com/ghadj/Graph-Split-SAT-Solver) · [Nonverbal Sounds in Unity](https://github.com/ghadj/nonverbal-sounds-unity) · [Microscopy Blending Tool](https://github.com/ghadj/microscopy-blending-tool) · [Dev Container](https://github.com/ghadj/dev-container)
+[Just a LIF](https://github.com/ghadj/Just-A-LIF) · [Kohonen Neural Network](https://github.com/ghadj/Kohonen-Neural-Network) · [RBF Neural Network](https://github.com/ghadj/RBF-Neural-Network) · [Simple Neural Network](https://github.com/ghadj/Simple-Neural-Network) · [Graph Split SAT Solver](https://github.com/ghadj/Graph-Split-SAT-Solver) · [Nonverbal Sounds in Unity](https://github.com/ghadj/nonverbal-sounds-unity) · [Microscopy Blending Tool](https://github.com/ghadj/microscopy-blending-tool) · [Dev Container](https://github.com/ghadj/dev-container) · [Photon Mapping](https://github.com/ghadj/Photon-Mapping)
