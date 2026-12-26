@@ -11,7 +11,6 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 ## Research
 
 - **[Cat V1 Simple Cell](https://github.com/ghadj/Cat-V1-Simple-Cell)**: Simulation of a simple cell in the cat primary visual cortex (V1) and its receptive field, built with the Brian 2 neural simulator.
-- **[Pix2Pix Live](https://github.com/ghadj/pix2pix-live)**: An implementation of the Pix2Pix conditional GAN for image-to-image translation in TensorFlow, with a live webcam demo that turns edge maps or blurred frames into generated images.
 
 ## Tools
 
