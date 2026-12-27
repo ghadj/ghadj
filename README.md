@@ -30,6 +30,7 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 ## Practice
 
 - **[LeetCode Archive](https://github.com/ghadj/leet-code-archive)**: Java solutions to 42 LeetCode problems, organised by topic, with alternative approaches for some.
+- **[Clean Code Notes](https://github.com/ghadj/clean-code)**: Chapter-by-chapter study notes on Robert C. Martin's *Clean Code*, with a short critical review.
 
 ## Archived
 
