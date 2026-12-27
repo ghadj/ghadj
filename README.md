@@ -8,6 +8,11 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 2. G. Hadjiantonis, P. Paromita, K. Mundnich, A. Nadarajan, B. Booth, S. Narayanan and T. Chaspari. Dynamical Systems Modeling of Day-to-Day Signal-Based Patterns of Emotional Self-Regulation and Stress Spillover in Highly Demanding Health Professions. *IEEE EMBC*, pp. 284–287, 2020. [doi:10.1109/EMBC44109.2020.9175604](https://doi.org/10.1109/EMBC44109.2020.9175604)
 3. G. Hadjiantonis, G. Bugmann and C. Christodoulou. Characterization of Inputs from Filtered Intracellular Recordings. *14th International Neural Coding Workshop*, 2021 (presentation).
 
+### Theses
+
+1. G. Hadjiantonis. Topic Change in Robot-Facilitated Group Discussions. MSc thesis, *KTH Royal Institute of Technology*, 2024.
+2. G. Hadjiantonis. Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex. BSc thesis, *University of Cyprus*, 2020.
+
 ## Research
 
 - **[Cat V1 Simple Cell](https://github.com/ghadj/Cat-V1-Simple-Cell)**: Simulation of a simple cell in the cat primary visual cortex (V1) and its receptive field, built with the Brian 2 neural simulator.
