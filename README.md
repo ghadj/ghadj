@@ -20,7 +20,6 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 ## Tools
 
 - **[Claude Code Dev Container Template](https://github.com/ghadj/claude-code-devcontainer-template)**: A reusable template that runs Claude Code inside a Docker dev container, with filesystem isolation and a default-deny network firewall.
-- **[Draft Interval](https://github.com/ghadj/draft-interval)**: A minimal gesture study tool for artists: load local images, set a timer, and practise drawing with full-screen focus.
 - **[Rosbag Extract Audio Video](https://github.com/ghadj/rosbag-extract-audio-video)**: Extracts audio and video from ROS bag files, including recordings where the camera images and the audio are stored in separate bags. Based on jsk_rosbag_tools.
 - **[Dotfiles](https://github.com/ghadj/dotfiles)**: Personal configuration files for macOS development with Zsh, tmux and Vim/Neovim.
 
