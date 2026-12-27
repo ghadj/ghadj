@@ -11,7 +11,7 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 ### Theses
 
 1. G. Hadjiantonis. Topic Change in Robot-Facilitated Group Discussions. MSc thesis, *KTH Royal Institute of Technology*, 2024.
-2. G. Hadjiantonis. Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex. BSc thesis, *University of Cyprus*, 2020.
+2. G. Hadjiantonis. Operational Mode and Information Representation in Simple Cells of the Cat Primary Visual Cortex. BSc thesis, *University of Cyprus*, 2021.
 
 ## Research
 
