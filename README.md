@@ -17,6 +17,10 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 
 - **[Cat V1 Simple Cell](https://github.com/ghadj/Cat-V1-Simple-Cell)**: Simulation of a simple cell in the cat primary visual cortex (V1) and its receptive field, built with the Brian 2 neural simulator.
 
+## Side projects
+
+- **[Motley Chess](https://motleychess.github.io/)**: Unfair chess, daily. Random armies, a poster for every deal, and no server.
+
 ## Tools
 
 - **[Claude Code Dev Container Template](https://github.com/ghadj/claude-code-devcontainer-template)**: A reusable template that runs Claude Code inside a Docker dev container, with filesystem isolation and a default-deny network firewall.
