@@ -19,7 +19,7 @@ Software engineer with an MSc in Computer Science from KTH and published researc
 
 ## Side projects
 
-- **[Motley Chess](https://motleychess.github.io/)**: Unfair chess, daily. Random armies, a poster for every deal, and no server. [Code](https://github.com/motleychess/motleychess.github.io)
+- **[Motley Chess](https://motleychess.github.io/)**: A daily chess puzzle game with random armies. Every puzzle is machine-checked to have one answer, and it works offline. [Code](https://github.com/motleychess/motleychess.github.io)
 
 ## Tools
 
